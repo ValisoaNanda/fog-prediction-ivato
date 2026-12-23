@@ -1,7 +1,7 @@
 # Explainable Machine Learning for Three-Hour-Ahead Fog Prediction: A Case Study of Ivato Airport
 
 Code for the paper *Explainable Machine Learning for Three-Hour-Ahead Fog Prediction: A Case Study of
-Ivato Airport*. Preprint: https://doi.org/10.5281/zenodo.24362148
+Ivato Airport*. Preprint: https://doi.org/10.5281/zenodo.24362147
 
 The code predicts fog (visibility below 1 km with FG reported) three hours ahead from routine hourly METAR
 reports at Ivato (FMMI, Madagascar), and tests the same method at Dhaka (VGHS) and Bogota (SKBO).
@@ -59,7 +59,7 @@ with the versions in `requirements.txt`.
 ## Citation
 
     Andriafalimanana, V. (2026). Explainable Machine Learning for Three-Hour-Ahead Fog Prediction:
-    A Case Study of Ivato Airport. Preprint. Zenodo. https://doi.org/10.5281/zenodo.24362148
+    A Case Study of Ivato Airport. Preprint. Zenodo. https://doi.org/10.5281/zenodo.24362147
 
 ## Licence
 
