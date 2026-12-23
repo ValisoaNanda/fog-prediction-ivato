@@ -1,0 +1,5 @@
+airport,operating_point,threshold,hits,misses,false_alarms,POD,FAR,CSI
+SKBO,Max CSI (main),0.9690000000000009,7.0,43.0,58.0,0.14,0.8923076923076924,0.06481481481481481
+SKBO,FAR <= 0.6 on 2022,,,,,,,
+SKBO,FAR <= 0.5 on 2022,,,,,,,
+SKBO,FAR <= 0.4 on 2022,,,,,,,

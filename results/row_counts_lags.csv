@@ -1,0 +1,7 @@
+,FMMI,VGHS,SKBO
+1 raw reports in window,122307,85256,139103
+2 on-the-hour reports,122307,85099,139103
+3 exact 3-h pairs,121096,83271,136245
+4 after removing '///' cloud,121095,83271,136245
+5 after removing missing values,119488,81176,131085
+fog targets (fog at t+3 h),478,1018,505
